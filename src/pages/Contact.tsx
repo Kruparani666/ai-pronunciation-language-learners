@@ -65,7 +65,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <h3 className="font-semibold">Email Us</h3>
-                  <p className="text-sm text-muted-foreground">support@speakperfect.app</p>
+                  <p className="text-sm text-muted-foreground">aipronunciationcoach@gmail.com</p>
                 </div>
               </div>
             </div>
